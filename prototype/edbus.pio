@@ -1,18 +1,25 @@
 .pio_version 0
-.program edbus
 
-loop:
-    pull
-    out pins, 1
-    jmp loop
+.program edbus
+  set pindirs, 1
+  set pins, 0
+  nop [31]
+  set pins, 1
+.wrap_target
+  in pins, 1
+.wrap
 
 % c-sdk {
-static inline void edbus_program_init(PIO pio, uint sm, uint offset, uint pin) {
+
+static inline void edbus_program_init(PIO pio, uint sm, uint offset) {
     pio_sm_config c = edbus_program_get_default_config(offset);
 
-    sm_config_set_out_pins(&c, pin, 1);
-    pio_gpio_init(pio, pin);
-    pio_sm_set_consecutive_pindirs(pio, sm, pin, 1, true);
+    pio_gpio_init(pio, 3);
+
+    sm_config_set_set_pins(&c, 3, 1);
+    sm_config_set_in_pins(&c, 3);
+    sm_config_set_in_shift(&c, false, true, 32);
+    sm_config_set_clkdiv(&c, 1.0);
 
     pio_sm_init(pio, sm, offset, &c);
     pio_sm_set_enabled(pio, sm, true);
