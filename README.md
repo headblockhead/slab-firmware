@@ -1,29 +1,27 @@
 # interchange-firmware
-Version 4
 
 ## Tasks
 
-### Build
-
-Directory: build
+### build
 
 ```bash
+mkdir -p build
+cd build
 cmake ..
 cmake --build . -j $(nproc)
 ```
 
-### Clean
+### clean
 
 ```bash
 rm -rf build
 mkdir build
 ```
 
-### Upload
+### upload
 
-Requires: build
-Directory: build
+requires: build
 
 ```bash
-cp ./prototype/prototype.uf2 $(findmnt -S LABEL=RPI-RP2 -o TARGET -fn)
+cp ./build/prototype/prototype.uf2 $(findmnt -S LABEL=RPI-RP2 -o TARGET -fn)
 ```
