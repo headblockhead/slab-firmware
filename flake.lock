@@ -37,11 +37,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796072425,
-        "narHash": "sha256-3rIGp4QDFauVGzaMkJrVDOLp1ogUKFsIqAJJ7ZVsUUQ=",
+        "lastModified": 1796165749,
+        "narHash": "sha256-CCq588P3Gg+AwpZ7LDqJjyfWdJvEQDNrQErgG2v4FRY=",
         "ref": "refs/heads/master",
-        "rev": "2ccdd4ba5f03f06b50875899d2195881050f6fdb",
-        "revCount": 42,
+        "rev": "36dc8bcee25e11418dc921cb8868fa6a8d7e8065",
+        "revCount": 43,
         "type": "git",
         "url": "https://seed.edwardh.dev/rad:z2AihL5EFL98E9nhuwguu6tj51yYN"
       },
