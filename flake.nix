@@ -2,8 +2,8 @@
   description = "Interchange Keyboard firmware";
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    pico-edbus.url = "git+https://seed.edwardh.dev/rad:z2AihL5EFL98E9nhuwguu6tj51yYN";
-    #pico-edbus.url = "git+file:///home/headb/Projects/pico-edbus";
+    #pico-edbus.url = "git+https://seed.edwardh.dev/rad:z2AihL5EFL98E9nhuwguu6tj51yYN";
+    pico-edbus.url = "git+file:///home/headb/Projects/pico-edbus";
   };
 
   outputs =
